@@ -1,7 +1,7 @@
 {
   "versionCode": 4,
   "versionName": "2.3.0",
-  "apk": "https://github.com/salahfathy23333-ops/tag-rep-releases/releases/download/v2.3.0/tag-rep.apk",
-  "sha256": "02f61410e128fb654329c7861d4e9738b0ac641cdab374b7e4f00b4026b3eed5",
+  "apk": "https://raw.githubusercontent.com/salahfathy23333-ops/tag-rep-releases/main/releases/tag-rep-2.3.0.apk",
+  "sha256": "30147a1107f30687b5823ac5e44ff93e0fab1ed3d9ea2273789b3aad9dae68d8",
   "notes": "تحديث داخل التطبيق، والبيانات بتفضل زي ما هي."
 }
