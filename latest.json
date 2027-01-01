@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "2.3.0",
-  "apk": "https://raw.githubusercontent.com/salahfathy23333-ops/tag-rep-releases/main/releases/tag-rep-2.3.0.apk",
-  "sha256": "30147a1107f30687b5823ac5e44ff93e0fab1ed3d9ea2273789b3aad9dae68d8",
-  "notes": "تحديث داخل التطبيق، والبيانات بتفضل زي ما هي."
+  "versionCode": 5,
+  "versionName": "2.4.0",
+  "apk": "https://raw.githubusercontent.com/salahfathy23333-ops/tag-rep-releases/main/releases/tag-rep-2.4.0.apk",
+  "sha256": "288fe379fcf956bf0b3248131014cdd830dc8eac7ce0ed92126a6d593ddfe5a0",
+  "notes": "الفواتير والمسودات بتظهر فورا، فلتر التاريخ بيشتغل بتاريخ النهاردة، واعتماد وحذف المسودات، وسبب فشل الرفع بيظهر بوضوح، والتحديث بيتحمّل لوحده وبعدين تضغط تثبيت."
 }
