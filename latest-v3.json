@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "3.0.0-alpha10",
-  "url": "https://raw.githubusercontent.com/salahfathy23333-ops/tag-rep-releases/main/releases/tag-rep-3.0.0-alpha10.apk",
-  "sha256": "59b9d942fcace0bd505488b10a06be00bd3a539e55df4f36c1d57260c92eff9b",
-  "notes": "أسعار الشراء وأقل سعر بيع بتظهر لما تضغط على كل واحد، وكود الصنف بيظهر في كارت الصنف، والتطبيق بيشيك على التحديثات لوحده ويحمّلها من جوه التطبيق."
+  "versionCode": 20,
+  "versionName": "3.0.0-alpha11",
+  "url": "https://raw.githubusercontent.com/salahfathy23333-ops/tag-rep-releases/main/releases/tag-rep-3.0.0-alpha11.apk",
+  "sha256": "c9c50064e21eb54167550b95c3cbf7deb02faf22f6e4d1050d1d002d3eb550b7",
+  "notes": "السعر بقى جوه الكارت فوق اسم الصنف، والكود أخف، واسم النسخة في البانر بيظهر صح. التحديث بيتحمّل من جوه التطبيق لما تضغط عليه."
 }
